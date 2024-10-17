@@ -1,3 +1,3 @@
-| **ID**   | **Descripción**                                                                 | **Estabilidad** | **Comentarios** |
-|----------|---------------------------------------------------------------------------------|-----------------|-----------------|
-| OBJ-01   | El sistema deberá gestionar las cintas y películas disponibles en el video club: adquisiciones, retiradas, disponibilidad, etc. | Alta            | Ninguno          |
+| ID     | Objetivo                           | Descripción                                                                                 | Estabilidad | Comentarios |
+|--------|------------------------------------|---------------------------------------------------------------------------------------------|-------------|-------------|
+| OBJ–01 | Gestionar las cintas y películas    | El sistema deberá gestionar las cintas y películas disponibles en el vídeo club: adquisiciones, retiradas, disponibilidad, etc. | alta        | ninguno     |
